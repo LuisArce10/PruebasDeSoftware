@@ -1,0 +1,19 @@
+package com.PruebasSoftware;
+
+public class ProductoService {
+    private ProductoRepository repository;
+
+    public ProductoService (ProductoRepository repository){
+        this.repository = repository;
+    }
+
+    public String consultarProducto(Integer id) {
+        if (id == null) return "Debe ingresar los datos requeridos";
+        if (id <= 0) return "Ingrese un ID válido";
+
+        Producto producto = repository.findById(id);
+        if (producto == null) return "Producto no encontrado";
+
+        return producto.getNombre();
+    }
+}
