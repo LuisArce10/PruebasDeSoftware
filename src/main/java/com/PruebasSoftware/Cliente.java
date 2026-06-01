@@ -5,6 +5,8 @@ public class Cliente {
     private String nombre;
     private String correo;
     private boolean activo;
+    
+    //Comentario prueba1
 
     public Cliente(int id, String nombre, String correo, boolean activo) {
         this.id = id;
